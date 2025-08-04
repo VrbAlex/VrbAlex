@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm **Alexandr Vorobiov**
 
-<!--
-**VrbAlex/VrbAlex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical 3D Artist & pipeline‑developer with 8+ years of CGI‑production experience; now transitioning into **DevOps & cloud engineering** 🌐
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+
+- Design and optimize 3D pipelines for CGI projects  
+- Build and maintain automated workflows in production environments  
+- Develop infrastructure as code & CI/CD tooling  
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+- 3D tools: Houdini, Redshift, Adobe After Effects  
+- DevOps: Docker, Kubernetes, Terraform  
+- Scripting: VEX, Python, Bash  
+- CI/CD: GitHub Actions
+
+---
+
+## 🧪 Selected Projects / Showreel
+
+> https://avrb.studio
+
+---
+
+## 📥 Get In Touch
+
+- **LinkedIn**: [Alexandr Vorobiov](https://www.linkedin.com/in/alexandrvorobiov/)  
+- **Website**: [AVrb.Studio](https://avrb.studio)
+
+---
